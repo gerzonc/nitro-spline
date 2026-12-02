@@ -1,0 +1,19 @@
+{
+  "name": "nitro-ui-spline",
+  "version": "0.1.0",
+  "peerDependencies": {
+    "react": "19.3.0"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./package.json": "./package.json"
+  },
+  "imports": {
+    "#nitro/*": "./nitrogen/generated/shared/javascript/*.cjs"
+  },
+  "dependencies": {
+    "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8",
+    "nitro-ui-renderer": "0.3.0"
+  }
+}

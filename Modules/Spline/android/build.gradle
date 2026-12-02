@@ -1,0 +1,3 @@
+dependencies {
+    implementation 'design.spline:spline-runtime:0.3.4'
+}

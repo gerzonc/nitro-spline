@@ -1,0 +1,24 @@
+{
+  "originHash" : "c630f1125feaa048c2bb101063e3c80b7603962c0c6dcc1781a7d3f8bc917ec9",
+  "pins" : [
+    {
+      "identity" : "simdutf-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/margelo/simdutf-swift.git",
+      "state" : {
+        "revision" : "61f496fcdd7f53f713474affae2a13503f318833",
+        "version" : "1.1.0"
+      }
+    },
+    {
+      "identity" : "spline-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/splinetool/spline-ios.git",
+      "state" : {
+        "revision" : "e6fa2ee9761d1b781a13ed420da6563f9cadfa88",
+        "version" : "0.3.5"
+      }
+    }
+  ],
+  "version" : 3
+}

@@ -1,0 +1,22 @@
+{
+  "environment": "bare",
+  "cxxNamespace": [
+    "app",
+    "spline"
+  ],
+  "apple": {
+    "moduleName": "Spline"
+  },
+  "android": {
+    "namespace": [
+      "app",
+      "spline"
+    ],
+    "cxxLibName": "Spline"
+  },
+  "ignorePaths": [
+    "**/node_modules",
+    "**/.build",
+    "**/.swiftpm"
+  ]
+}
