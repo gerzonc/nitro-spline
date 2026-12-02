@@ -15,6 +15,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "version-packages": "changeset version && bun install --lockfile-only --ignore-scripts",
     "postinstall": "nitro-ui prepare",
     "start": "nitro-ui start",
     "ios": "nitro-ui ios",
@@ -22,6 +23,7 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
+    "@changesets/cli": "^3.1.0",
     "@types/react": "19.3.0",
     "nitro-ui-harness": "0.3.0",
     "typescript": "7.0.2"

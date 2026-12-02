@@ -111,6 +111,10 @@ bun run nitro-ui test --platform android --device <emulator-serial>
 - [react-spline](https://github.com/splinetool/react-spline) — Spline’s integration for React websites.
 - [spline-ios](https://github.com/splinetool/spline-ios) — Spline’s native runtime used by `SplineView` on iOS.
 
+## Contributing
+
+For changes to `Modules/Spline`, run `bun run changeset` and include the generated file in your pull request. Documentation and sample-only changes don’t need a changeset.
+
 ## License
 
 [MIT](LICENSE)

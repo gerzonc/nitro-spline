@@ -1,6 +1,25 @@
 {
   "name": "nitro-ui-spline",
   "version": "0.1.0",
+  "description": "Interactive native Spline scenes for NitroUI on iOS and Android.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gerzonc/nitro-ui-spline.git",
+    "directory": "Modules/Spline"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src",
+    "ios",
+    "android/build.gradle",
+    "android/src",
+    "Package.swift",
+    "nitro.json",
+    "nitrogen/generated"
+  ],
   "peerDependencies": {
     "react": "19.3.0"
   },
