@@ -1,5 +1,5 @@
 import { expect, fn, it, render, waitFor } from 'nitro-ui-harness'
-import { SplineView } from 'nitro-ui-spline'
+import { SplineView } from '../../src'
 import { teapot, suzanne } from './scene'
 
 it('reports a bad URL, then renders a replacement scene', async () => {

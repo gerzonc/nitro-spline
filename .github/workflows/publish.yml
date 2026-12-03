@@ -38,8 +38,7 @@ jobs:
         env:
           VERSION: ${{ inputs.version }}
         run: |
-          test "$(node -p 'require("./Modules/Spline/package.json").version')" = "$VERSION"
+          test "$(node -p 'require("./package.json").version')" = "$VERSION"
           bun run changeset status --output="$RUNNER_TEMP/release-plan.json"
           node -e 'if (require(process.argv[1]).releases.length) process.exit(1)' "$RUNNER_TEMP/release-plan.json"
-          cd Modules/Spline
           npm publish --access public

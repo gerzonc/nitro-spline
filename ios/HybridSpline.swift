@@ -17,7 +17,7 @@ final class HybridSpline: HybridSplineSpec {
 
   override init() throws {
     try super.init()
-    view.accessibilityIdentifier = "nitro-ui-spline.viewport"
+    view.accessibilityIdentifier = "nitro-spline.viewport"
   }
 
   private func clearPlayer() {

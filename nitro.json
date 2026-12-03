@@ -15,6 +15,7 @@
     "cxxLibName": "Spline"
   },
   "ignorePaths": [
+    "example",
     "**/node_modules",
     "**/.build",
     "**/.swiftpm"

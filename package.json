@@ -1,31 +1,56 @@
 {
-  "dependencies": {
-    "nitro-ui-cli": "0.3.0",
-    "nitro-ui-core": "0.3.0",
-    "nitro-ui-glass": "0.3.0",
-    "nitro-ui-navigation": "0.3.0",
-    "nitro-ui-renderer": "0.3.0",
-    "nitro-ui-spline": "workspace:*",
+  "name": "nitro-spline",
+  "version": "1.0.0",
+  "description": "Interactive native Spline scenes for NitroUI on iOS and Android.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gerzonc/nitro-ui-spline.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "assets/nitro-spline.svg",
+    "src",
+    "ios",
+    "android/build.gradle",
+    "android/src",
+    "Package.swift",
+    "nitro.json",
+    "nitrogen/generated"
+  ],
+  "peerDependencies": {
     "react": "19.3.0"
   },
-  "workspaces": [
-    "Modules/*"
-  ],
-  "name": "splineexample",
-  "private": true,
   "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./package.json": "./package.json"
+  },
+  "imports": {
+    "#nitro/*": "./nitrogen/generated/shared/javascript/*.cjs"
+  },
+  "dependencies": {
+    "nitro-core": "1.0.0-alpha.nightly.137.gd4793c40b8b8",
+    "nitro-ui-renderer": "0.3.0"
+  },
+  "workspaces": [
+    ".",
+    "example"
+  ],
   "scripts": {
-    "version-packages": "changeset version && bun install --lockfile-only --ignore-scripts",
-    "postinstall": "nitro-ui prepare",
-    "start": "nitro-ui start",
-    "ios": "nitro-ui ios",
-    "android": "nitro-ui android",
-    "typecheck": "tsc --noEmit"
+    "codegen": "nitrogen . --out nitrogen/generated",
+    "prepack": "bun run codegen",
+    "typecheck": "tsc --noEmit && bun run --cwd example typecheck",
+    "version-packages": "changeset version && bun install --lockfile-only --ignore-scripts"
   },
   "devDependencies": {
     "@changesets/cli": "^3.1.0",
     "@types/react": "19.3.0",
-    "nitro-ui-harness": "0.3.0",
-    "typescript": "7.0.2"
+    "typescript": "7.0.2",
+    "nitrogen": "1.0.0-alpha.nightly.137.gd4793c40b8b8",
+    "nitro-ui-cli": "0.3.0",
+    "react": "19.3.0"
   }
 }
