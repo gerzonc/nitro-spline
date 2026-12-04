@@ -5,7 +5,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gerzonc/nitro-ui-spline.git"
+    "url": "git+https://github.com/gerzonc/nitro-spline.git"
   },
   "publishConfig": {
     "access": "public"
