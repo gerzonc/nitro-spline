@@ -2,7 +2,9 @@
 
 # nitro-spline
 
-Render interactive [Spline](https://spline.design/) scenes in [NitroUI](https://nitro-ui.com/) apps for iOS and Android. `SplineView` uses Spline’s native players, so you can load a scene over HTTPS or bundle it for offline use without a WebView.
+[Spline](https://spline.design/) is a browser-based 3D design tool where teams can model objects, animate them, and add interactions. **nitro-spline** lets you bring those scenes into a [NitroUI](https://nitro-ui.com/) app on iOS and Android.
+
+Export a scene from Spline and pass it to `SplineView`. It plays natively from a hosted URL or a bundled file, without a WebView.
 
 [Installation](#installation) · [Usage](#usage) · [API](#api) · [Example app](#example-app)
 
