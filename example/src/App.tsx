@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from 'react'
 import { createStackNavigator, NavigationContainer, SharedElement, type StackNavigationProp } from 'nitro-ui-navigation'
 import { ScrollView, ScrollViewContent, TapGestureRecognizer, Text, View, useColorScheme, useSafeAreaInsets } from 'nitro-ui-renderer'
-import { SplineView } from 'nitro-ui-spline'
+import { SplineView } from '../../src'
 import { LiquidGlassView, isLiquidGlassSupported } from 'nitro-ui-glass'
 import { suzanne, teapot } from './scene'
 

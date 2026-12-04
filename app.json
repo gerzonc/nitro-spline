@@ -1,7 +1,0 @@
-{
-  "name": "SplineExample",
-  "modules": [
-    "Modules/*",
-    "node_modules/nitro-ui-glass"
-  ]
-}

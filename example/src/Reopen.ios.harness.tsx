@@ -1,7 +1,7 @@
 import { useLayoutEffect } from 'react'
 import { expect, it, render, waitFor } from 'nitro-ui-harness'
 import { createStackNavigator, NavigationContainer, SharedElement, type StackNavigationProp } from 'nitro-ui-navigation'
-import { SplineView } from 'nitro-ui-spline'
+import { SplineView } from '../../src'
 import { teapot } from './scene'
 
 type Routes = { Index: undefined; Study: undefined }
