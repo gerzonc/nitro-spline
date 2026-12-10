@@ -19,7 +19,7 @@ cd "$consumer"
 echo '{"name":"consumer","private":true}' > package.json
 echo '{"name":"Consumer"}' > app.json
 mkdir -p ios/NitroUI.xcodeproj android
-bun add ./nitro-spline-*.tgz nitro-ui-cli@0.3.0 react@19.3.0
+bun add ./nitro-spline-*.tgz nitro-ui-cli@0.5.0 react@19.3.0
 bun run nitro-ui prepare
 test -f .nitro/native/app-spline/Package.swift
 grep -q Spline .nitro/android/packages.json
