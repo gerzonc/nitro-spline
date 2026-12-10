@@ -10,9 +10,9 @@ Export a scene from Spline and pass it to `SplineView`. It plays natively from a
 
 ## Installation
 
-The library targets NitroUI **0.3.0** with React **19.3.0**, iOS **16+**, and Android **API 26+** with Vulkan support.
+The library targets NitroUI **0.5.0** with React **19.3.0**, iOS **16+**, and Android **API 26+** with Vulkan support.
 
-NitroUI 0.3.0 automatically links native modules listed in your app’s `dependencies`. For a published release, run these commands in your app:
+NitroUI 0.5.0 automatically links native modules listed in your app’s `dependencies`. For a published release, run these commands in your app:
 
 ```sh
 bun add nitro-spline
